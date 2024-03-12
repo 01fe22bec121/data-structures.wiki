@@ -1,4 +1,4 @@
-//armsstrong no
+//1)armsstrong no
 #include<stdio.h>
 #include<math.h>
 int arms(int);
@@ -30,7 +30,7 @@ int arms(int n)
     }
     return sum;
 }
-//reversing
+//2) reversing
 #include<stdio.h>
 int ext_digit(int);
 main()
@@ -54,7 +54,7 @@ int ext_digit(int n)
    }
    return s;
 }
-//reversing integer
+//3) reversing integer
 #include<stdio.h>
 #include<math.h>
 int rev(int);
